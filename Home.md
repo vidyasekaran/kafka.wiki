@@ -5,6 +5,27 @@ URLS and git repositories i used to learn kafka.
 1. https://www.confluent.io/blog/apache-kafka-spring-boot-application
    https://github.com/igorkosandyak/spring-boot-kafka
 2. http://kafka.apache.org/documentation.html
+
+Below is related to confluence platform which provides some ecosystem surrouding kafka there may be some other platforms aldo
+https://cwiki.apache.org/confluence/display/KAFKA/Ecosystem
+http://kafka.apache.org/documentation.html#uses - (The JDBC connector allows you to import data from any relational database with a JDBC driver into Kafka topics. By using JDBC, this connector can support a wide variety of databases without requiring custom code for each one.)
+hdfsconnector - The HDFS connector allows you to export data from Kafka topics to HDFS files in a variety of formats and integrates with Hive to make data immediately available for querying with HiveQL.
+
+Developing a Simple Connector
+https://docs.confluent.io/2.0.0/connect/devguide.html#developing-a-simple-connector
+
+https://docs.confluent.io/2.0.0/connect/connect-jdbc/docs/index.html
+
+
+Kafka streams
+Kafka Streams is a client library for building mission-critical real-time applications and microservices, where the input and/or output data is stored in Kafka clusters.
+
+kafka connect
+
+Writing data from the console and writing it back to the console is a convenient place to start, but you'll probably want to use data from other sources or export data from Kafka to other systems. For many systems, instead of writing custom integration code you can use Kafka Connect to import or export data.
+
+
+
 3. https://sookocheff.com/post/kafka/kafka-in-a-nutshell/  (Very Useful to understand kafka)
 
 What is Kafka?
